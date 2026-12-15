@@ -8,8 +8,8 @@ body {
   height: 100vh;
   overflow: hidden;
   background:
-    radial-gradient(circle at 72% 44%,
-      #ffd166 54px, #0000 55px),
+    radial-gradient(circle at 88% 18%,
+      #fff3d0 15px, #0000 16px),
     linear-gradient(#1a1040,
       #ff5c8a 70%, #23243a 70%);
 }

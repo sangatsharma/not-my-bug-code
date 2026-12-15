@@ -3,7 +3,7 @@
 Open `index.html` in a browser and the car drives.
 
 - **`index.html`** lists the parts: a road, and a car with a roof, a body and two wheels.
-- **`style.css`** paints them. There are no images: the car, the sun and the skyline are all CSS.
+- **`style.css`** paints them. There are no images: the car, the moon and the skyline are all CSS.
 - **`drive.js`** counts up one number, `--x`, as time passes.
 
 ## The trick

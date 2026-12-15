@@ -4,7 +4,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 
 | Folder | What it makes | Made with |
 |---|---|---|
-| [car-html-css-js](car-html-css-js) | A sports car driving into the sunset | HTML, CSS, JavaScript |
+| [car-html-css-js](car-html-css-js) | A sports car driving at dusk | HTML, CSS, JavaScript |
 
 ## How to run one
 
