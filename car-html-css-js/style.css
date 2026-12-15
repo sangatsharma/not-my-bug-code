@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  --x: 0;
+}
+
+.road {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 72% 44%,
+      #ffd166 54px, #0000 55px),
+    linear-gradient(#1a1040,
+      #ff5c8a 70%, #23243a 70%);
+}
+
+.road::before, .road::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 22px;
+  height: 6px;
+  background: linear-gradient(
+    90deg, white 50%, #0000 0)
+    calc(var(--x) * -1px) 0 / 100px;
+}
+
+.road::before {
+  bottom: 30%;
+  height: 46px;
+  background: linear-gradient(90deg,
+    #2d1650 35%, #0000 0 45%,
+    #2d1650 0 60%, #0000 0)
+    calc(var(--x) * -0.2px) 0 / 200px;
+}
+
+.car {
+  position: absolute;
+  bottom: 46px;
+  left: calc(50% - 165px);
+  width: 330px;
+  height: 100px;
+}
+
+.roof {
+  position: absolute;
+  left: 78px;
+  width: 150px;
+  height: 42px;
+  border: 7px solid #d90429;
+  border-radius: 80px 120px 0 0;
+  background: linear-gradient(90deg,
+    #9be7ff 45%, #d90429 0 50%,
+    #9be7ff 0);
+}
+
+.body {
+  position: absolute;
+  top: 38px;
+  width: 330px;
+  height: 46px;
+  border-radius: 16px 110px 14px 14px;
+  background: linear-gradient(
+    #ff3b4e, #a4001d);
+  box-shadow: inset 9px 0 #ff9f1c,
+    inset -10px 0 #fff3b0;
+  color: white;
+  font: italic 900 20px/46px sans-serif;
+  text-align: center;
+}
+
+.wheel {
+  position: absolute;
+  bottom: 0;
+  width: 42px;
+  height: 42px;
+  border: 9px solid #111;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    #eee 0 26deg, #444 0 72deg);
+  rotate: calc(var(--x) * 1.9deg);
+}
+
+.back { left: 36px; }
+.front { right: 38px; }
