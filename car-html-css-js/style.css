@@ -25,12 +25,12 @@ body {
 }
 
 .road::before {
-  bottom: 30%;
-  height: 46px;
   background: linear-gradient(90deg,
     #2d1650 35%, #0000 0 45%,
     #2d1650 0 60%, #0000 0)
     calc(var(--x) * -0.2px) 0 / 200px;
+  bottom: 30%;
+  height: 46px;
 }
 
 .car {
