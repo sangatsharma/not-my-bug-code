@@ -13,6 +13,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | [clean-code-magic-numbers](clean-code-magic-numbers) | Clean code: a tiny GTA 6 style wanted level with two bare fives that mean different things, before and after | JavaScript |
 | [clean-code-better-comments](clean-code-better-comments) | Clean code: a pet game that loses a pet because a comment never said why, before and after | JavaScript |
 | [clean-code-dead-code](clean-code-dead-code) | Clean code: a World Cup goal alert where the fix went into an old copy nobody uses, before and after | JavaScript |
+| [clean-code-guard-clauses](clean-code-guard-clauses) | Clean code: a concert ticket line whose nested ifs hide two swapped messages, before and after | JavaScript |
 | [nested-ifs-guard-clauses](nested-ifs-guard-clauses) | Three nested ifs flattened with guard clauses, before and after | JavaScript |
 
 ## How to run one
