@@ -8,6 +8,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | [christmas-tree-html-css-js](christmas-tree-html-css-js) | A Christmas tree with lights and falling snow | HTML, CSS, JavaScript |
 | [new-year-fireworks-html-css-js](new-year-fireworks-html-css-js) | New Year fireworks | HTML, CSS, JavaScript |
 | [new-year-fireworks-countdown](new-year-fireworks-countdown) | A countdown to midnight that ends in fireworks | HTML, CSS, JavaScript |
+| [clean-code-misleading-names](clean-code-misleading-names) | Clean code: why a wrong variable name causes bugs, before and after | JavaScript |
 
 ## How to run one
 
