@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(
+    #03040f, #0b1038 70%, #2a1a4a);
+}
+
+canvas {
+  position: absolute;
+}
+
+h1 {
+  position: absolute;
+  inset: auto 0 6vh;
+  margin: 0;
+  text-align: center;
+  font: 300 6vw sans-serif;
+  color: white;
+  text-shadow: 0 0 24px #ffd43b;
+}
+
+b {
+  display: block;
+  font-size: 14vw;
+  line-height: 1;
+  color: #ffe9a8;
+}

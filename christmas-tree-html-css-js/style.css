@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  --glow: 0;
+  --snow: 0;
+}
+
+.night {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 86% 18%,
+      #fff3d0 15px, #0000 16px),
+    linear-gradient(#0a1238,
+      #41559f 84%, #f4f8ff 84%);
+}
+
+.tree {
+  position: absolute;
+  bottom: 10px;
+  left: calc(50% - 95px);
+  width: 190px;
+  height: 222px;
+}
+
+.trunk {
+  position: absolute;
+  bottom: 0;
+  left: 82px;
+  width: 26px;
+  height: 30px;
+  background: #7a4a2b;
+}
+
+.leaves {
+  position: absolute;
+  clip-path: polygon(
+    50% 0, 100% 100%, 0 100%);
+  background: linear-gradient(90deg,
+    #23a55a 50%, #15803d 0);
+}
+
+.low { inset: 100px 0 24px; }
+.mid { inset: 58px 24px 72px; }
+.top { inset: 20px 48px 120px; }
+
+.star {
+  position: absolute;
+  left: 78px;
+  width: 34px;
+  height: 34px;
+  background: #ffd43b;
+  clip-path: polygon(50% 0, 63% 36%,
+    100% 38%, 70% 60%, 81% 97%,
+    50% 75%, 19% 97%, 30% 60%,
+    0 38%, 37% 36%);
+}
+
+.lights {
+  position: absolute;
+  left: 90px;
+  top: 64px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #ffe066;
+  box-shadow: -14px 24px #ff6b6b,
+    18px 30px #74c0fc,
+    -32px 58px #ffe066,
+    2px 54px white,
+    36px 64px #ff6b6b,
+    -58px 108px #74c0fc,
+    -24px 94px #ff6b6b,
+    14px 98px #ffe066,
+    54px 108px white;
+  opacity: calc(0.3 + var(--glow));
+  filter: drop-shadow(
+    0 0 calc(var(--glow) * 9px) gold);
+}
+
+.snow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(2px at 18% 22%,
+      white 80%, #0000),
+    radial-gradient(1px at 64% 12%,
+      white 80%, #0000),
+    radial-gradient(2px at 82% 58%,
+      white 80%, #0000),
+    radial-gradient(1px at 30% 70%,
+      white 80%, #0000),
+    radial-gradient(3px at 48% 90%,
+      white 80%, #0000),
+    radial-gradient(1px at 88% 84%,
+      white 80%, #0000);
+  background-size: 130px 150px, 90px 110px;
+  background-position:
+    0 calc(var(--snow) * 1px),
+    0 calc(var(--snow) * 0.6px);
+}

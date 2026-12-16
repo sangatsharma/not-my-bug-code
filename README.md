@@ -5,6 +5,9 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | Folder | What it makes | Made with |
 |---|---|---|
 | [car-html-css-js](car-html-css-js) | A sports car driving at dusk | HTML, CSS, JavaScript |
+| [christmas-tree-html-css-js](christmas-tree-html-css-js) | A Christmas tree with lights and falling snow | HTML, CSS, JavaScript |
+| [new-year-fireworks-html-css-js](new-year-fireworks-html-css-js) | New Year fireworks | HTML, CSS, JavaScript |
+| [new-year-fireworks-countdown](new-year-fireworks-countdown) | A countdown to midnight that ends in fireworks | HTML, CSS, JavaScript |
 
 ## How to run one
 
