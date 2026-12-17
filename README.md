@@ -14,6 +14,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | [clean-code-better-comments](clean-code-better-comments) | Clean code: a pet game that loses a pet because a comment never said why, before and after | JavaScript |
 | [clean-code-dead-code](clean-code-dead-code) | Clean code: a World Cup goal alert where the fix went into an old copy nobody uses, before and after | JavaScript |
 | [clean-code-guard-clauses](clean-code-guard-clauses) | Clean code: a concert ticket line whose nested ifs hide two swapped messages, before and after | JavaScript |
+| [clean-code-cleaner-loops](clean-code-cleaner-loops) | Clean code: one loop skips your number one song, before and after filter, map and reduce | JavaScript |
 | [clean-code-long-conditions](clean-code-long-conditions) | Clean code: one long if lets a ten year old watch an 18+ movie, before and after | JavaScript |
 | [nested-ifs-guard-clauses](nested-ifs-guard-clauses) | Three nested ifs flattened with guard clauses, before and after | JavaScript |
 
