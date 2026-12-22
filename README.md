@@ -20,6 +20,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | [clean-code-safe-changes](clean-code-safe-changes) | Clean code: sorting Grandma's wish list for yourself turns her top wish into socks, before and after a copy | JavaScript |
 | [clean-code-extract-function](clean-code-extract-function) | Clean code: two workouts in a row and the streak says 1, a long function before and after extracting its steps | JavaScript |
 | [clean-code-single-responsibility](clean-code-single-responsibility) | Clean code: one change makes a group chat show every name twice, one function with two jobs before and after splitting them | JavaScript |
+| [clean-code-flag-arguments](clean-code-flag-arguments) | Clean code: one `true` sends a close-friends story to every follower, a flag argument before and after writing the two functions | JavaScript |
 | [nested-ifs-guard-clauses](nested-ifs-guard-clauses) | Three nested ifs flattened with guard clauses, before and after | JavaScript |
 
 ## How to run one
