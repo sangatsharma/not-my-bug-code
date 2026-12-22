@@ -19,6 +19,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | [clean-code-long-conditions](clean-code-long-conditions) | Clean code: one long if lets a ten year old watch an 18+ movie, before and after | JavaScript |
 | [clean-code-safe-changes](clean-code-safe-changes) | Clean code: sorting Grandma's wish list for yourself turns her top wish into socks, before and after a copy | JavaScript |
 | [clean-code-extract-function](clean-code-extract-function) | Clean code: two workouts in a row and the streak says 1, a long function before and after extracting its steps | JavaScript |
+| [clean-code-single-responsibility](clean-code-single-responsibility) | Clean code: one change makes a group chat show every name twice, one function with two jobs before and after splitting them | JavaScript |
 | [nested-ifs-guard-clauses](nested-ifs-guard-clauses) | Three nested ifs flattened with guard clauses, before and after | JavaScript |
 
 ## How to run one
