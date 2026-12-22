@@ -5,6 +5,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | Folder | What it makes | Made with |
 |---|---|---|
 | [car-html-css-js](car-html-css-js) | A sports car driving at dusk | HTML, CSS, JavaScript |
+| [todo-app-html-css-js](todo-app-html-css-js) | A to-do app: add tasks, tick them off, a counter that keeps up | HTML, CSS, JavaScript |
 | [christmas-tree-html-css-js](christmas-tree-html-css-js) | A Christmas tree with lights and falling snow | HTML, CSS, JavaScript |
 | [new-year-fireworks-html-css-js](new-year-fireworks-html-css-js) | New Year fireworks | HTML, CSS, JavaScript |
 | [new-year-fireworks-countdown](new-year-fireworks-countdown) | A countdown to midnight that ends in fireworks | HTML, CSS, JavaScript |
@@ -16,6 +17,8 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | [clean-code-guard-clauses](clean-code-guard-clauses) | Clean code: a concert ticket line whose nested ifs hide two swapped messages, before and after | JavaScript |
 | [clean-code-cleaner-loops](clean-code-cleaner-loops) | Clean code: one loop skips your number one song, before and after filter, map and reduce | JavaScript |
 | [clean-code-long-conditions](clean-code-long-conditions) | Clean code: one long if lets a ten year old watch an 18+ movie, before and after | JavaScript |
+| [clean-code-safe-changes](clean-code-safe-changes) | Clean code: sorting Grandma's wish list for yourself turns her top wish into socks, before and after a copy | JavaScript |
+| [clean-code-extract-function](clean-code-extract-function) | Clean code: two workouts in a row and the streak says 1, a long function before and after extracting its steps | JavaScript |
 | [nested-ifs-guard-clauses](nested-ifs-guard-clauses) | Three nested ifs flattened with guard clauses, before and after | JavaScript |
 
 ## How to run one
