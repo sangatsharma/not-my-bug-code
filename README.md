@@ -22,6 +22,7 @@ Every folder here is the complete, working code from one **Not My Bug** video. I
 | [clean-code-single-responsibility](clean-code-single-responsibility) | Clean code: one change makes a group chat show every name twice, one function with two jobs before and after splitting them | JavaScript |
 | [clean-code-flag-arguments](clean-code-flag-arguments) | Clean code: one `true` sends a close-friends story to every follower, a flag argument before and after writing the two functions | JavaScript |
 | [clean-code-fewer-parameters](clean-code-fewer-parameters) | Clean code: five arguments in a row send the driver to the airport instead of your home, a long parameter list before and after passing one object | JavaScript |
+| [clean-code-side-effects](clean-code-side-effects) | Clean code: checking your score resets your streak in our own word game, a hidden side effect before and after moving the change into its own function | JavaScript |
 | [nested-ifs-guard-clauses](nested-ifs-guard-clauses) | Three nested ifs flattened with guard clauses, before and after | JavaScript |
 
 ## How to run one
